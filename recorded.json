@@ -1,0 +1,53 @@
+{
+  "manifest_check": {
+    "counts": {
+      "train": 1232,
+      "validation": 218,
+      "kvasir": 100,
+      "clinicdb": 62,
+      "colondb": 380,
+      "etis": 196,
+      "cvc300": 60
+    },
+    "seed": 42,
+    "seed_replay_equal": true,
+    "cross_split_path_matches": 0,
+    "split_comparisons": 21,
+    "images_with_matching_raw_mask_stem": 2248,
+    "cleaned_masks_located_by_name": 2248,
+    "clinicdb_directory_case_differs": true,
+    "additional_clinicdb_folder_files": 495
+  },
+  "saved_cleaning_report": {
+    "total_valid_pairs": 2248,
+    "total_expected": 2248,
+    "corrupt_images": 0,
+    "corrupt_masks": 0,
+    "dimension_mismatches": 0,
+    "non_binary_masks_fixed": 0
+  },
+  "saved_duplicate_report": {
+    "image": {
+      "within": {
+        "colondb": 17,
+        "etis": 3,
+        "cvc300": 2
+      },
+      "shared": {}
+    },
+    "mask": {
+      "within": {
+        "colondb": 14
+      },
+      "shared": {
+        "colondb / cvc300": 59
+      }
+    }
+  },
+  "official_archives_verified": false,
+  "direct_mask_comparison": {
+    "candidate_pairs_checked": 59,
+    "byte_identical_processed_mask_pairs": 59,
+    "pairs_with_different_image_sizes_in_bytes": 59
+  }
+}
