@@ -1,0 +1,7 @@
+*
+!/.gitignore
+!/verify.py
+!/recorded.json
+!/README.md
+!/requirements.txt
+!/test_verify.py
